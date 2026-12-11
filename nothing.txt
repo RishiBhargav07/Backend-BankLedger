@@ -1,0 +1,2 @@
+mongodb+srv://rishibhargav0703_db_user:WeZnf2IL1MNCDfyY@interview-ai-cluster.wcgdw7q.mongodb.net/interview-master
+
